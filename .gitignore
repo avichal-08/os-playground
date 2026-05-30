@@ -1,0 +1,12 @@
+# Build outputs
+build/
+
+# Object files
+*.o
+
+# Temporary files
+*.swp
+*~
+
+# VS Code
+.vscode/
